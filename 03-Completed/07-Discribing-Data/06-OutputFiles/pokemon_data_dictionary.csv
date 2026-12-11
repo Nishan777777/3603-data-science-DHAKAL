@@ -1,0 +1,14 @@
+column,meaning,dtype,scale,missing,distinct
+#,Pokédex identifier,int64,nominal,0,721
+Name,Pokémon name,object,nominal,0,800
+Type 1,Primary type,category,nominal,0,18
+Type 2,Secondary type,category,nominal,386,18
+Total,Sum of six stats,int64,ratio,0,200
+HP,HP game statistic,int64,ratio,0,94
+Attack,Attack game statistic,int64,ratio,0,111
+Defense,Defense game statistic,int64,ratio,0,103
+Sp. Atk,Sp. Atk game statistic,int64,ratio,0,105
+Sp. Def,Sp. Def game statistic,int64,ratio,0,92
+Speed,Speed game statistic,int64,ratio,0,108
+Generation,Release generation,int64,ordinal,0,6
+Legendary,Legendary status,category,nominal,0,2
