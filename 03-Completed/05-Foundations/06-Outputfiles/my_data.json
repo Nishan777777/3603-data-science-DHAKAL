@@ -1,0 +1,14 @@
+[
+  {
+    "Course":"Math",
+    "Score":90
+  },
+  {
+    "Course":"Python",
+    "Score":95
+  },
+  {
+    "Course":"Finance",
+    "Score":88
+  }
+]
